@@ -1,0 +1,279 @@
+{
+  "id": "primarul",
+  "name": "PRIMARUL",
+  "tagline": "sesizează primăria",
+  "singular": "Primărie",
+  "icon": "🏛️",
+  "color": "#1a4d8f",
+  "data": "https://chiuta.ro/vatra-date/primarul/",
+  "tag": "vatra-primarul",
+  "version": "0.5.0",
+  "fields": {
+    "email": "E-mail",
+    "phone": "Telefon",
+    "website": "Site",
+    "opening_hours": "Program"
+  },
+  "reports": {
+    "ok": "✅ Date corecte",
+    "wrong": "✏️ Date greșite",
+    "missing": "❌ Nu există"
+  },
+  "bad": [],
+  "filters": [],
+  "mail": {
+    "base": "https://chiuta.ro/vatra-date/primarul/uat/",
+    "title": "Sesizează primăria",
+    "categories": [
+      "Groapă sau drum stricat",
+      "Iluminat public defect",
+      "Gunoi sau deșeuri",
+      "Apă sau canalizare",
+      "Spațiu verde sau copac periculos",
+      "Animale fără stăpân",
+      "Altă problemă"
+    ]
+  },
+  "i18n": {
+    "en": {
+      "tagline": "write to the town hall",
+      "singular": "Town hall",
+      "fields": {
+        "email": "E-mail",
+        "phone": "Phone",
+        "website": "Website",
+        "opening_hours": "Hours"
+      },
+      "reports": {
+        "ok": "✅ Correct details",
+        "wrong": "✏️ Wrong details",
+        "missing": "❌ Not there"
+      },
+      "mail": {
+        "title": "Write to the town hall",
+        "categories": [
+          "Pothole or damaged road",
+          "Broken street light",
+          "Litter or waste",
+          "Water or sewage",
+          "Green space or dangerous tree",
+          "Stray animals",
+          "Another problem"
+        ]
+      }
+    },
+    "hu": {
+      "tagline": "írj a polgármesteri hivatalnak",
+      "singular": "Polgármesteri hivatal",
+      "fields": {
+        "email": "E-mail",
+        "phone": "Telefon",
+        "website": "Honlap",
+        "opening_hours": "Nyitvatartás"
+      },
+      "reports": {
+        "ok": "✅ Helyes adatok",
+        "wrong": "✏️ Hibás adatok",
+        "missing": "❌ Nincs ott"
+      },
+      "mail": {
+        "title": "Bejelentés a hivatalnak",
+        "categories": [
+          "Kátyú vagy rossz út",
+          "Hibás közvilágítás",
+          "Szemét vagy hulladék",
+          "Víz vagy csatorna",
+          "Zöldterület vagy veszélyes fa",
+          "Kóbor állatok",
+          "Egyéb probléma"
+        ]
+      }
+    },
+    "de": {
+      "tagline": "schreib dem Rathaus",
+      "singular": "Rathaus",
+      "fields": {
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "website": "Website",
+        "opening_hours": "Öffnungszeiten"
+      },
+      "reports": {
+        "ok": "✅ Daten stimmen",
+        "wrong": "✏️ Daten falsch",
+        "missing": "❌ Nicht vorhanden"
+      },
+      "mail": {
+        "title": "Dem Rathaus melden",
+        "categories": [
+          "Schlagloch oder defekte Straße",
+          "Defekte Straßenlampe",
+          "Müll oder Abfall",
+          "Wasser oder Kanal",
+          "Grünfläche oder gefährlicher Baum",
+          "Streunende Tiere",
+          "Anderes Problem"
+        ]
+      }
+    },
+    "fr": {
+      "tagline": "écrivez à la mairie",
+      "singular": "Mairie",
+      "fields": {
+        "email": "E-mail",
+        "phone": "Téléphone",
+        "website": "Site",
+        "opening_hours": "Horaires"
+      },
+      "reports": {
+        "ok": "✅ Données justes",
+        "wrong": "✏️ Données fausses",
+        "missing": "❌ Introuvable"
+      },
+      "mail": {
+        "title": "Signaler à la mairie",
+        "categories": [
+          "Nid-de-poule ou route abîmée",
+          "Éclairage public en panne",
+          "Déchets",
+          "Eau ou égouts",
+          "Espace vert ou arbre dangereux",
+          "Animaux errants",
+          "Autre problème"
+        ]
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Ai văzut o problemă? Spune-i primăriei.",
+      "lead": "Pui punctul pe hartă, scrii ce nu merge, iar aplicația pregătește e-mailul către primăria comunei sau orașului respectiv.",
+      "cards": [
+        [
+          "✉️",
+          "Pleacă de la tine",
+          "Trimiți din programul tău de e-mail și primești răspunsul direct."
+        ],
+        [
+          "🔐",
+          "Fără intermediar",
+          "Primăria e găsită pe telefon; textul și numele tău nu ajung la noi."
+        ]
+      ],
+      "faq": [
+        [
+          "Cât durează răspunsul?",
+          "Pentru petiții, OG 27/2002 prevede în general 30 de zile. Cere număr de înregistrare. Petițiile anonime nu sunt luate în seamă."
+        ],
+        [
+          "Sunt adresele corecte?",
+          "Lista de contacte e din decembrie 2020 și unele s-au putut schimba. Verifică pe site-ul primăriei."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Seen a problem? Tell the town hall.",
+      "lead": "Put a point on the map, say what is wrong, and the app prepares an e-mail to the town hall in charge of that place (Romania).",
+      "cards": [
+        [
+          "✉️",
+          "Sent by you",
+          "It goes from your own mail program and the answer comes to you."
+        ],
+        [
+          "🔐",
+          "No middleman",
+          "The town hall is found on your phone; your text and name never reach us."
+        ]
+      ],
+      "faq": [
+        [
+          "How long is the answer?",
+          "Romanian petition law (OG 27/2002) generally allows 30 days. Ask for a registration number. Anonymous petitions are ignored."
+        ],
+        [
+          "Are the addresses right?",
+          "The contact list dates from December 2020 and some may have changed. Check the town hall website."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hibát láttál? Szólj a hivatalnak.",
+      "lead": "Tegyél pontot a térképre, írd le a gondot, és az alkalmazás elkészíti az e-mailt az illetékes romániai polgármesteri hivatalnak.",
+      "cards": [
+        [
+          "✉️",
+          "Te küldöd",
+          "A saját leveleződből megy, és a válasz hozzád érkezik."
+        ],
+        [
+          "🔐",
+          "Nincs közvetítő",
+          "A hivatalt a telefonod keresi meg; a szöveged és a neved nem jut el hozzánk."
+        ]
+      ],
+      "faq": [
+        [
+          "Mennyi idő a válasz?",
+          "A román petíciós törvény (OG 27/2002) általában 30 napot ad. Kérj iktatószámot. A névtelen beadványokat nem veszik figyelembe."
+        ],
+        [
+          "Jók a címek?",
+          "A lista 2020 decemberéből való, némelyik megváltozhatott. Ellenőrizd a hivatal honlapján."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Ein Problem entdeckt? Sag es dem Rathaus.",
+      "lead": "Punkt auf der Karte setzen, Problem beschreiben, und die App bereitet die E-Mail an das zuständige Rathaus in Rumänien vor.",
+      "cards": [
+        [
+          "✉️",
+          "Du sendest selbst",
+          "Aus deinem Mailprogramm, die Antwort kommt zu dir."
+        ],
+        [
+          "🔐",
+          "Ohne Vermittler",
+          "Das Rathaus wird auf dem Telefon ermittelt; Text und Name erreichen uns nie."
+        ]
+      ],
+      "faq": [
+        [
+          "Wie lange dauert die Antwort?",
+          "Das rumänische Petitionsrecht (OG 27/2002) sieht in der Regel 30 Tage vor. Aktenzeichen verlangen. Anonyme Eingaben werden ignoriert."
+        ],
+        [
+          "Stimmen die Adressen?",
+          "Die Liste stammt von Dezember 2020. Bitte auf der Website des Rathauses prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Un problème ? Dites-le à la mairie.",
+      "lead": "Placez un point sur la carte, décrivez le problème, et l’application prépare l’e-mail à la mairie roumaine compétente.",
+      "cards": [
+        [
+          "✉️",
+          "Envoyé par vous",
+          "Depuis votre messagerie, et la réponse vous revient."
+        ],
+        [
+          "🔐",
+          "Sans intermédiaire",
+          "La mairie est trouvée sur le téléphone ; votre texte et votre nom ne nous parviennent jamais."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel délai de réponse ?",
+          "La loi roumaine sur les pétitions (OG 27/2002) prévoit en général 30 jours. Demandez un numéro d’enregistrement. Les pétitions anonymes sont ignorées."
+        ],
+        [
+          "Les adresses sont-elles justes ?",
+          "La liste date de décembre 2020. Vérifiez sur le site de la mairie."
+        ]
+      ]
+    }
+  }
+}
