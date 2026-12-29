@@ -1,0 +1,53 @@
+{
+ "tagline": "ramosar e primariaqe",
+ "singular": "Primària",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefono",
+  "website": "Web-rig",
+  "opening_hours": "Programo"
+ },
+ "reports": {
+  "ok": "✅ Vorte datură",
+  "wrong": "✏️ Dośale datură",
+  "missing": "❌ Naj othe"
+ },
+ "landing": {
+  "headline": "Dikhlian problemo? Phen e primariaqe.",
+  "lead": "Thov jekh punkto pe harta, phen so naj laććho, thaj i aplikàcia lasarel jekh e-mail, ramome rumunikanes, vaś i primària savi ʒanel pal kodo than (Rumùnia).",
+  "cards": [
+   [
+    "✉️",
+    "Bićhales les tu",
+    "ʒal andar ćiro e-mail programo thaj o anglunipen avel tuθe."
+   ],
+   [
+    "🔐",
+    "Bi maśkarutnesqo",
+    "I primària arakhel pes po telefono; ćiro teksto thaj anav ńikana na aresen kaθe amende."
+   ]
+  ],
+  "faq": [
+   [
+    "Kozom aźukeres o anglunipen?",
+    "O rumunikano zakono vaś petìcie (OG 27/2002) del sar regula 30 dives. Mang registraciaqo nùmero. E petìcie bi anavesqe na len pes anglal."
+   ],
+   [
+    "E adrese si vorte?",
+    "I kontaktenqi lìsta si andar decembri 2020 thaj varesave śaj parrudile. Dikh e primariaqi web-rig."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Ramosar e primariaqe",
+  "categories": [
+   "Xiv vaj phagado drom",
+   "Phaglo dromesqo dud",
+   "Melalipen vaj gunojo",
+   "Pani vaj kanalizàcia",
+   "Zeleno than vaj darano rukh",
+   "ʒukela thaj aver ʒivutre bi gazdasqo",
+   "Aver problemo"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "tagline": "escreve à câmara",
+ "singular": "Câmara municipal",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefone",
+  "website": "Site",
+  "opening_hours": "Horário"
+ },
+ "reports": {
+  "ok": "✅ Dados corretos",
+  "wrong": "✏️ Dados errados",
+  "missing": "❌ Não está lá"
+ },
+ "landing": {
+  "headline": "Viste um problema? Avisa a câmara.",
+  "lead": "Marca um ponto no mapa, diz o que está mal e a aplicação prepara um e-mail para a câmara responsável por esse local (Roménia).",
+  "cards": [
+   [
+    "✉️",
+    "Enviado por ti",
+    "Segue do teu próprio programa de e-mail e a resposta vem para ti."
+   ],
+   [
+    "🔐",
+    "Sem intermediários",
+    "A câmara é identificada no teu telemóvel; o teu texto e o teu nome nunca nos chegam."
+   ]
+  ],
+  "faq": [
+   [
+    "Quanto demora a resposta?",
+    "A lei romena das petições (OG 27/2002) prevê, em geral, 30 dias. Pede um número de registo. As petições anónimas são ignoradas."
+   ],
+   [
+    "Os endereços estão corretos?",
+    "A lista de contactos é de dezembro de 2020 e alguns podem ter mudado. Consulta o site da câmara."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Escrever à câmara",
+  "categories": [
+   "Buraco ou estrada danificada",
+   "Candeeiro de rua avariado",
+   "Lixo ou resíduos",
+   "Água ou esgotos",
+   "Espaço verde ou árvore perigosa",
+   "Animais abandonados",
+   "Outro problema"
+  ]
+ }
+}

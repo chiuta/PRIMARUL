@@ -1,0 +1,53 @@
+{
+ "tagline": "skribu al la urbodomo",
+ "singular": "Urbodomo",
+ "fields": {
+  "email": "Retpoŝto",
+  "phone": "Telefono",
+  "website": "Retejo",
+  "opening_hours": "Horaro"
+ },
+ "reports": {
+  "ok": "✅ Ĝustaj informoj",
+  "wrong": "✏️ Eraraj informoj",
+  "missing": "❌ Ne estas tie"
+ },
+ "landing": {
+  "headline": "Ĉu vi vidis problemon? Diru al la urbodomo.",
+  "lead": "Metu punkton sur la mapon, diru, kio misas, kaj la aplikaĵo pretigas retmesaĝon al la urbodomo respondeca pri tiu loko (Rumanio).",
+  "cards": [
+   [
+    "✉️",
+    "Sendata de vi",
+    "Ĝi iras el via propra retpoŝtprogramo, kaj la respondo venas al vi."
+   ],
+   [
+    "🔐",
+    "Sen peranto",
+    "La urbodomo estas trovata en via telefono; viaj teksto kaj nomo neniam atingas nin."
+   ]
+  ],
+  "faq": [
+   [
+    "Kiom daŭras la respondo?",
+    "La rumana leĝo pri petskriboj (OG 27/2002) ĝenerale permesas 30 tagojn. Petu registran numeron. Anonimaj petskriboj estas ignorataj."
+   ],
+   [
+    "Ĉu la adresoj estas ĝustaj?",
+    "La listo de kontaktoj datas de decembro 2020, kaj iuj eble ŝanĝiĝis. Kontrolu la retejon de la urbodomo."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Skribi al la urbodomo",
+  "categories": [
+   "Truo aŭ difektita vojo",
+   "Difektita stratlampo",
+   "Rubo aŭ rubaĵoj",
+   "Akvo aŭ kloako",
+   "Verda spaco aŭ danĝera arbo",
+   "Senmastraj bestoj",
+   "Alia problemo"
+  ]
+ }
+}

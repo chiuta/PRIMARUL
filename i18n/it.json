@@ -1,0 +1,53 @@
+{
+ "tagline": "scrivi al municipio",
+ "singular": "Municipio",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefono",
+  "website": "Sito web",
+  "opening_hours": "Orari"
+ },
+ "reports": {
+  "ok": "✅ Dati corretti",
+  "wrong": "✏️ Dati errati",
+  "missing": "❌ Non c’è"
+ },
+ "landing": {
+  "headline": "Hai visto un problema? Dillo al municipio.",
+  "lead": "Metti un punto sulla mappa, spiega cosa non va e l’app prepara un’e-mail al municipio competente per quel luogo (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "La invii tu",
+    "Parte dal tuo programma di posta e la risposta arriva a te."
+   ],
+   [
+    "🔐",
+    "Nessun intermediario",
+    "Il municipio viene trovato sul tuo telefono; il testo e il nome non arrivano mai a noi."
+   ]
+  ],
+  "faq": [
+   [
+    "Quanto tempo serve per la risposta?",
+    "La legge romena sulle petizioni (OG 27/2002) concede in genere 30 giorni. Chiedi un numero di protocollo. Le petizioni anonime vengono ignorate."
+   ],
+   [
+    "Gli indirizzi sono giusti?",
+    "L’elenco dei contatti risale a dicembre 2020 e alcuni possono essere cambiati. Controlla il sito del municipio."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Scrivi al municipio",
+  "categories": [
+   "Buca o strada dissestata",
+   "Lampione guasto",
+   "Rifiuti o immondizia",
+   "Acqua o fognature",
+   "Verde pubblico o albero pericoloso",
+   "Animali randagi",
+   "Altro problema"
+  ]
+ }
+}

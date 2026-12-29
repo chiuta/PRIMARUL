@@ -1,0 +1,53 @@
+{
+ "tagline": "belediyege yaz",
+ "singular": "Belediye",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefon",
+  "website": "Sayt",
+  "opening_hours": "İş saatları"
+ },
+ "reports": {
+  "ok": "✅ Malümat doğru",
+  "wrong": "✏️ Malümat yañlış",
+  "missing": "❌ Anda yoq"
+ },
+ "landing": {
+  "headline": "Problema kördiñmi? Belediyege ayt.",
+  "lead": "Haritağa noqta qoy, ne yahşı olmağanını yaz, programma ise o yerge baqqan belediyege e-mail azırlar (Romaniya).",
+  "cards": [
+   [
+    "✉️",
+    "Sen yollaysıñ",
+    "Mektüp öz poçta programmañdan kete ve cevap saña kele."
+   ],
+   [
+    "🔐",
+    "Vastacı yoq",
+    "Belediye telefonıñda tapıla; metniñ ve adıñ bizge iç kelmey."
+   ]
+  ],
+  "faq": [
+   [
+    "Cevap ne qadar vaqıtta kele?",
+    "Rumıniyanıñ muracaatlar qanunı (OG 27/2002) umumen 30 kün bere. Qayd nomerini sora. Adsız muracaatlar diqqatqa alınmay."
+   ],
+   [
+    "Adresler doğrumı?",
+    "Bağlantı cedveli 2020 senesi dekabrdan, bazıları deñişken olmaq mümkün. Belediyeniñ saytına baq."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Belediyege yaz",
+  "categories": [
+   "Çuqur yaki bozuq yol",
+   "Soqaq çırağı bozuq",
+   "Çöp yaki qaldıqlar",
+   "Suv yaki kanalizatsiya",
+   "Yeşil saa yaki havflı terek",
+   "Saipsiz ayvanlar",
+   "Başqa problema"
+  ]
+ }
+}

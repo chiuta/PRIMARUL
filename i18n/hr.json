@@ -1,0 +1,53 @@
+{
+ "tagline": "piši gradskoj upravi",
+ "singular": "Gradska vijećnica",
+ "fields": {
+  "email": "E-pošta",
+  "phone": "Telefon",
+  "website": "Web-stranica",
+  "opening_hours": "Radno vrijeme"
+ },
+ "reports": {
+  "ok": "✅ Točni podaci",
+  "wrong": "✏️ Netočni podaci",
+  "missing": "❌ Nije ondje"
+ },
+ "landing": {
+  "headline": "Vidiš problem? Javi gradskoj upravi.",
+  "lead": "Stavi točku na kartu, napiši što nije u redu i aplikacija priprema e-poruku upravi grada ili općine nadležne za to mjesto (Rumunjska).",
+  "cards": [
+   [
+    "✉️",
+    "Šalješ ti",
+    "Poruka ide iz tvog programa za e-poštu i odgovor stiže tebi."
+   ],
+   [
+    "🔐",
+    "Bez posrednika",
+    "Nadležna uprava pronalazi se na tvom telefonu; tvoj tekst i ime nikad ne dolaze do nas."
+   ]
+  ],
+  "faq": [
+   [
+    "Koliko se čeka odgovor?",
+    "Rumunjski zakon o predstavkama (OG 27/2002) u pravilu daje rok od 30 dana. Zatraži urudžbeni broj. Anonimne se predstavke ne uzimaju u obzir."
+   ],
+   [
+    "Jesu li adrese točne?",
+    "Popis kontakata je iz prosinca 2020. i neke su se adrese možda promijenile. Provjeri web-stranicu gradske uprave."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Piši gradskoj upravi",
+  "categories": [
+   "Rupa ili oštećena cesta",
+   "Pokvarena ulična rasvjeta",
+   "Smeće ili otpad",
+   "Voda ili kanalizacija",
+   "Zelena površina ili opasno stablo",
+   "Napuštene životinje",
+   "Drugi problem"
+  ]
+ }
+}

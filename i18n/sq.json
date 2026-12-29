@@ -1,0 +1,53 @@
+{
+ "tagline": "shkruaji bashkisë",
+ "singular": "Bashki",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefoni",
+  "website": "Faqja web",
+  "opening_hours": "Orari"
+ },
+ "reports": {
+  "ok": "✅ Të dhëna të sakta",
+  "wrong": "✏️ Të dhëna të gabuara",
+  "missing": "❌ S'është aty"
+ },
+ "landing": {
+  "headline": "Pe një problem? Tregoji bashkisë.",
+  "lead": "Vendos një pikë në hartë, trego çfarë nuk shkon dhe aplikacioni përgatit një e-mail për bashkinë përgjegjëse për atë vend (Rumani).",
+  "cards": [
+   [
+    "✉️",
+    "E dërgon ti",
+    "Niset nga programi yt i e-mailit dhe përgjigjja të vjen ty."
+   ],
+   [
+    "🔐",
+    "Pa ndërmjetës",
+    "Bashkia gjendet në telefonin tënd; teksti dhe emri yt nuk na vijnë kurrë neve."
+   ]
+  ],
+  "faq": [
+   [
+    "Sa zgjat përgjigjja?",
+    "Ligji rumun për peticionet (OG 27/2002) në përgjithësi lejon 30 ditë. Kërko një numër protokolli. Peticionet anonime nuk merren parasysh."
+   ],
+   [
+    "A janë të sakta adresat?",
+    "Lista e kontakteve është e dhjetorit 2020 dhe disa mund të kenë ndryshuar. Shiko faqen e bashkisë."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Shkruaji bashkisë",
+  "categories": [
+   "Gropë ose rrugë e dëmtuar",
+   "Ndriçim rrugor i prishur",
+   "Mbeturina",
+   "Ujësjellës ose kanalizime",
+   "Hapësirë e gjelbër ose pemë e rrezikshme",
+   "Kafshë endacake",
+   "Problem tjetër"
+  ]
+ }
+}

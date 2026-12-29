@@ -1,0 +1,53 @@
+{
+ "tagline": "napisz do urzędu gminy",
+ "singular": "Urząd gminy",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefon",
+  "website": "Strona WWW",
+  "opening_hours": "Godziny"
+ },
+ "reports": {
+  "ok": "✅ Dane poprawne",
+  "wrong": "✏️ Błędne dane",
+  "missing": "❌ Nie ma"
+ },
+ "landing": {
+  "headline": "Widzisz problem? Powiadom urząd gminy.",
+  "lead": "Postaw punkt na mapie, napisz, co jest nie tak, a aplikacja przygotuje e-mail do urzędu właściwego dla tego miejsca (Rumunia).",
+  "cards": [
+   [
+    "✉️",
+    "Wysyłasz samodzielnie",
+    "Wiadomość idzie z twojego programu pocztowego, a odpowiedź trafia do ciebie."
+   ],
+   [
+    "🔐",
+    "Bez pośredników",
+    "Urząd jest wyszukiwany w telefonie; twój tekst i nazwisko nigdy do nas nie trafiają."
+   ]
+  ],
+  "faq": [
+   [
+    "Jak długo czeka się na odpowiedź?",
+    "Rumuńska ustawa o petycjach (OG 27/2002) przewiduje zwykle 30 dni. Poproś o numer rejestracyjny. Anonimowe petycje są pomijane."
+   ],
+   [
+    "Czy adresy są poprawne?",
+    "Lista kontaktów pochodzi z grudnia 2020 r. i niektóre mogły się zmienić. Sprawdź stronę urzędu."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Napisz do urzędu gminy",
+  "categories": [
+   "Dziura lub uszkodzona droga",
+   "Zepsuta latarnia",
+   "Śmieci lub odpady",
+   "Woda lub kanalizacja",
+   "Teren zielony lub niebezpieczne drzewo",
+   "Bezpańskie zwierzęta",
+   "Inny problem"
+  ]
+ }
+}

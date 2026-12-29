@@ -1,0 +1,53 @@
+{
+ "tagline": "scribe ad curiam",
+ "singular": "Curia",
+ "fields": {
+  "email": "Inscriptio electronica",
+  "phone": "Telephonum",
+  "website": "Situs interretialis",
+  "opening_hours": "Horae"
+ },
+ "reports": {
+  "ok": "✅ Data recta",
+  "wrong": "✏️ Data falsa",
+  "missing": "❌ Non adest"
+ },
+ "landing": {
+  "headline": "Malum vidisti? Dic curiae.",
+  "lead": "Pone punctum in tabula, dic quid mali sit, et applicatio epistulam electronicam parat ad curiam cui ille locus subest (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "A te missa",
+    "Ex tuo programmate epistulari exit et responsum ad te venit."
+   ],
+   [
+    "🔐",
+    "Nullus intercessor",
+    "Curia in telephono tuo invenitur; textus et nomen tuum ad nos numquam perveniunt."
+   ]
+  ],
+  "faq": [
+   [
+    "Quam diu responsum exspectatur?",
+    "Lex Romanica de petitionibus (OG 27/2002) plerumque 30 dies concedit. Numerum inscriptionis pete. Petitiones sine nomine neglegentur."
+   ],
+   [
+    "Suntne inscriptiones rectae?",
+    "Index inscriptionum a mense Decembri 2020 est et quaedam mutatae esse possunt. Situm curiae inspice."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Scribe ad curiam",
+  "categories": [
+   "Fovea aut via laesa",
+   "Lumen viarium fractum",
+   "Purgamenta",
+   "Aqua aut cloacae",
+   "Spatium viride aut arbor periculosa",
+   "Animalia errantia",
+   "Alia difficultas"
+  ]
+ }
+}

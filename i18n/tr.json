@@ -1,0 +1,53 @@
+{
+ "tagline": "belediyeye yaz",
+ "singular": "Belediye",
+ "fields": {
+  "email": "E-posta",
+  "phone": "Telefon",
+  "website": "Web sitesi",
+  "opening_hours": "Saatler"
+ },
+ "reports": {
+  "ok": "✅ Bilgiler doğru",
+  "wrong": "✏️ Bilgiler yanlış",
+  "missing": "❌ Yerinde yok"
+ },
+ "landing": {
+  "headline": "Sorun mu gördün? Belediyeye söyle.",
+  "lead": "Haritaya bir nokta koy, sorunu yaz; uygulama o yerden sorumlu belediyeye (Romanya) bir e-posta hazırlar.",
+  "cards": [
+   [
+    "✉️",
+    "Sen gönderirsin",
+    "Kendi e-posta programından gider, yanıt da sana gelir."
+   ],
+   [
+    "🔐",
+    "Aracı yok",
+    "Belediye telefonunda bulunur; metnin ve adın bize asla ulaşmaz."
+   ]
+  ],
+  "faq": [
+   [
+    "Yanıt ne kadar sürer?",
+    "Romanya dilekçe yasası (OG 27/2002) genellikle 30 gün tanır. Kayıt numarası iste. İsimsiz dilekçeler dikkate alınmaz."
+   ],
+   [
+    "Adresler doğru mu?",
+    "İletişim listesi Aralık 2020 tarihli ve bazıları değişmiş olabilir. Belediyenin web sitesine bak."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Belediyeye yaz",
+  "categories": [
+   "Çukur ya da bozuk yol",
+   "Arızalı sokak lambası",
+   "Çöp ya da atık",
+   "Su ya da kanalizasyon",
+   "Yeşil alan ya da tehlikeli ağaç",
+   "Sahipsiz hayvanlar",
+   "Başka bir sorun"
+  ]
+ }
+}

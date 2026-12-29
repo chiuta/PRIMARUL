@@ -1,0 +1,53 @@
+{
+ "tagline": "napište na obecní úřad",
+ "singular": "Obecní úřad",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefon",
+  "website": "Web",
+  "opening_hours": "Úřední hodiny"
+ },
+ "reports": {
+  "ok": "✅ Údaje sedí",
+  "wrong": "✏️ Chybné údaje",
+  "missing": "❌ Není tam"
+ },
+ "landing": {
+  "headline": "Vidíte problém? Řekněte to radnici.",
+  "lead": "Umístěte bod na mapu, popište, co je špatně, a aplikace připraví e-mail obecnímu úřadu, pod který dané místo spadá (Rumunsko).",
+  "cards": [
+   [
+    "✉️",
+    "Odesíláte vy",
+    "E-mail jde z vašeho poštovního programu a odpověď přijde vám."
+   ],
+   [
+    "🔐",
+    "Bez prostředníka",
+    "Úřad se dohledá přímo ve vašem telefonu; váš text ani jméno se k nám nikdy nedostanou."
+   ]
+  ],
+  "faq": [
+   [
+    "Jak dlouho trvá odpověď?",
+    "Rumunský zákon o peticích (OG 27/2002) obecně stanoví lhůtu 30 dnů. Vyžádejte si evidenční číslo. Anonymní petice se neberou v úvahu."
+   ],
+   [
+    "Jsou adresy správné?",
+    "Seznam kontaktů je z prosince 2020 a některé se mohly změnit. Ověřte si je na webu obecního úřadu."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Napsat na obecní úřad",
+  "categories": [
+   "Výtluk nebo poškozená silnice",
+   "Rozbité pouliční osvětlení",
+   "Nepořádek nebo odpad",
+   "Voda nebo kanalizace",
+   "Zeleň nebo nebezpečný strom",
+   "Toulavá zvířata",
+   "Jiný problém"
+  ]
+ }
+}

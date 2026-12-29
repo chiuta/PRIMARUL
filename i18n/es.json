@@ -1,0 +1,53 @@
+{
+ "tagline": "escribe al ayuntamiento",
+ "singular": "Ayuntamiento",
+ "fields": {
+  "email": "Correo",
+  "phone": "Teléfono",
+  "website": "Web",
+  "opening_hours": "Horario"
+ },
+ "reports": {
+  "ok": "✅ Datos correctos",
+  "wrong": "✏️ Datos erróneos",
+  "missing": "❌ No está"
+ },
+ "landing": {
+  "headline": "¿Has visto un problema? Díselo al ayuntamiento.",
+  "lead": "Pon un punto en el mapa, explica qué va mal y la app prepara un correo para el ayuntamiento responsable de ese lugar (Rumanía).",
+  "cards": [
+   [
+    "✉️",
+    "Lo envías tú",
+    "Sale de tu propio programa de correo y la respuesta te llega a ti."
+   ],
+   [
+    "🔐",
+    "Sin intermediarios",
+    "El ayuntamiento se localiza en tu teléfono; tu texto y tu nombre nunca nos llegan."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Cuánto tarda la respuesta?",
+    "La ley rumana de peticiones (OG 27/2002) concede en general 30 días. Pide un número de registro. Las peticiones anónimas se ignoran."
+   ],
+   [
+    "¿Son correctas las direcciones?",
+    "La lista de contactos es de diciembre de 2020 y algunas pueden haber cambiado. Comprueba la web del ayuntamiento."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Escribe al ayuntamiento",
+  "categories": [
+   "Bache o calzada dañada",
+   "Farola averiada",
+   "Basura o residuos",
+   "Agua o alcantarillado",
+   "Zona verde o árbol peligroso",
+   "Animales abandonados",
+   "Otro problema"
+  ]
+ }
+}
