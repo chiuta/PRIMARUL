@@ -1,0 +1,53 @@
+{
+ "tagline": "tulis kepada dewan bandaran",
+ "singular": "Dewan bandaran",
+ "fields": {
+  "email": "E-mel",
+  "phone": "Telefon",
+  "website": "Laman web",
+  "opening_hours": "Waktu operasi"
+ },
+ "reports": {
+  "ok": "✅ Maklumat betul",
+  "wrong": "✏️ Maklumat salah",
+  "missing": "❌ Tiada di situ"
+ },
+ "landing": {
+  "headline": "Nampak masalah? Beritahu dewan bandaran.",
+  "lead": "Letak titik di peta, nyatakan apa yang tidak kena, dan aplikasi menyediakan e-mel kepada dewan bandaran yang bertanggungjawab di situ (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Anda yang menghantar",
+    "Ia dihantar dari program e-mel anda sendiri dan jawapan sampai kepada anda."
+   ],
+   [
+    "🔐",
+    "Tiada orang tengah",
+    "Dewan bandaran dikenal pasti dalam telefon anda; teks dan nama anda tidak pernah sampai kepada kami."
+   ]
+  ],
+  "faq": [
+   [
+    "Berapa lama untuk jawapan?",
+    "Undang-undang petisyen Romania (OG 27/2002) lazimnya memberi 30 hari. Minta nombor pendaftaran. Petisyen tanpa nama diabaikan."
+   ],
+   [
+    "Adakah alamat betul?",
+    "Senarai hubungan ini dari Disember 2020, jadi sesetengahnya mungkin berubah. Semak laman dewan bandaran."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Tulis kepada dewan bandaran",
+  "categories": [
+   "Lubang atau jalan rosak",
+   "Lampu jalan rosak",
+   "Sampah",
+   "Air atau pembetungan",
+   "Kawasan hijau atau pokok berbahaya",
+   "Haiwan terbiar",
+   "Masalah lain"
+  ]
+ }
+}
