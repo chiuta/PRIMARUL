@@ -1,0 +1,53 @@
+{
+ "tagline": "tulis surat ke balai kota",
+ "singular": "Balai kota",
+ "fields": {
+  "email": "Email",
+  "phone": "Telepon",
+  "website": "Situs web",
+  "opening_hours": "Jam buka"
+ },
+ "reports": {
+  "ok": "✅ Data benar",
+  "wrong": "✏️ Data salah",
+  "missing": "❌ Tidak ada di sana"
+ },
+ "landing": {
+  "headline": "Melihat masalah? Beri tahu balai kota.",
+  "lead": "Taruh titik di peta, jelaskan yang salah, dan aplikasi menyiapkan email ke balai kota yang berwenang atas tempat itu (Rumania).",
+  "cards": [
+   [
+    "✉️",
+    "Dikirim oleh Anda",
+    "Dikirim dari program email Anda sendiri dan jawabannya sampai ke Anda."
+   ],
+   [
+    "🔐",
+    "Tanpa perantara",
+    "Balai kota dicari di ponsel Anda; teks dan nama Anda tidak pernah sampai ke kami."
+   ]
+  ],
+  "faq": [
+   [
+    "Berapa lama jawabannya?",
+    "Undang-undang petisi Rumania (OG 27/2002) umumnya memberi waktu 30 hari. Mintalah nomor registrasi. Petisi anonim diabaikan."
+   ],
+   [
+    "Apakah alamatnya benar?",
+    "Daftar kontak berasal dari Desember 2020 dan sebagian mungkin sudah berubah. Periksa situs balai kota."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Tulis ke balai kota",
+  "categories": [
+   "Lubang atau jalan rusak",
+   "Lampu jalan rusak",
+   "Sampah atau limbah",
+   "Air atau saluran pembuangan",
+   "Ruang hijau atau pohon berbahaya",
+   "Hewan liar",
+   "Masalah lain"
+  ]
+ }
+}
