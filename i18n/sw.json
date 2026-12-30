@@ -1,0 +1,53 @@
+{
+ "tagline": "andikia manispaa",
+ "singular": "Manispaa",
+ "fields": {
+  "email": "Barua pepe",
+  "phone": "Simu",
+  "website": "Tovuti",
+  "opening_hours": "Saa za kazi"
+ },
+ "reports": {
+  "ok": "✅ Maelezo sahihi",
+  "wrong": "✏️ Maelezo si sahihi",
+  "missing": "❌ Haipo hapo"
+ },
+ "landing": {
+  "headline": "Umeona tatizo? Iambie manispaa.",
+  "lead": "Weka alama kwenye ramani, eleza kilicho kibaya, na programu itaandaa barua pepe kwa manispaa inayohusika na mahali hapo (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Inatumwa na wewe",
+    "Inatoka katika programu yako ya barua na jibu linakujia wewe."
+   ],
+   [
+    "🔐",
+    "Hakuna mtu wa kati",
+    "Manispaa inatafutwa kwenye simu yako; maandishi na jina lako havitufikii kamwe."
+   ]
+  ],
+  "faq": [
+   [
+    "Jibu linachukua muda gani?",
+    "Sheria ya maombi ya Romania (OG 27/2002) kwa kawaida inaruhusu siku 30. Omba nambari ya usajili. Maombi yasiyo na jina yanapuuzwa."
+   ],
+   [
+    "Je, anwani ni sahihi?",
+    "Orodha ya mawasiliano ni ya Desemba 2020 na huenda baadhi zimebadilika. Angalia tovuti ya manispaa."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Andikia manispaa",
+  "categories": [
+   "Shimo au barabara iliyoharibika",
+   "Taa ya barabarani imeharibika",
+   "Takataka",
+   "Maji au maji taka",
+   "Eneo la kijani au mti hatari",
+   "Wanyama wanaozurura",
+   "Tatizo lingine"
+  ]
+ }
+}
