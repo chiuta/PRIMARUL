@@ -1,0 +1,53 @@
+{
+ "tagline": "skriv til rådhuset",
+ "singular": "Rådhus",
+ "fields": {
+  "email": "E-post",
+  "phone": "Telefon",
+  "website": "Nettsted",
+  "opening_hours": "Åpningstider"
+ },
+ "reports": {
+  "ok": "✅ Riktige opplysninger",
+  "wrong": "✏️ Feil opplysninger",
+  "missing": "❌ Ikke der"
+ },
+ "landing": {
+  "headline": "Sett et problem? Si fra til rådhuset.",
+  "lead": "Sett et punkt på kartet, beskriv hva som er galt, og appen lager en e-post til rådhuset som har ansvaret for stedet (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Sendt av deg",
+    "Den sendes fra ditt eget e-postprogram, og svaret kommer til deg."
+   ],
+   [
+    "🔐",
+    "Ingen mellomledd",
+    "Rådhuset finnes på telefonen din; teksten og navnet ditt når aldri oss."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvor lang tid tar svaret?",
+    "Den rumenske loven om henvendelser (OG 27/2002) gir vanligvis 30 dager. Be om et registreringsnummer. Anonyme henvendelser blir ignorert."
+   ],
+   [
+    "Er adressene riktige?",
+    "Kontaktlisten er fra desember 2020, og noe kan ha endret seg. Sjekk rådhusets nettsted."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Skriv til rådhuset",
+  "categories": [
+   "Hull i veien eller skadet vei",
+   "Ødelagt gatelys",
+   "Søppel eller avfall",
+   "Vann eller avløp",
+   "Grøntområde eller farlig tre",
+   "Løse dyr",
+   "Et annet problem"
+  ]
+ }
+}

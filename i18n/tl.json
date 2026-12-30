@@ -1,0 +1,53 @@
+{
+ "tagline": "sumulat sa munisipyo",
+ "singular": "Munisipyo",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telepono",
+  "website": "Website",
+  "opening_hours": "Oras"
+ },
+ "reports": {
+  "ok": "✅ Tamang detalye",
+  "wrong": "✏️ Maling detalye",
+  "missing": "❌ Wala roon"
+ },
+ "landing": {
+  "headline": "May nakitang problema? Sabihin sa munisipyo.",
+  "lead": "Maglagay ng punto sa mapa, sabihin kung ano ang mali, at maghahanda ang app ng e-mail sa munisipyong may sakop sa lugar na iyon (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Ikaw ang nagpadala",
+    "Galing ito sa sarili mong mail program at sa iyo darating ang sagot."
+   ],
+   [
+    "🔐",
+    "Walang tagapamagitan",
+    "Sa telepono mo hinahanap ang munisipyo; hindi kailanman nakakarating sa amin ang iyong teksto at pangalan."
+   ]
+  ],
+  "faq": [
+   [
+    "Gaano katagal bago sumagot?",
+    "Karaniwang 30 araw ang pinapayagan ng batas ng Romania sa petisyon (OG 27/2002). Humingi ng registration number. Binabalewala ang mga petisyong walang pangalan."
+   ],
+   [
+    "Tama ba ang mga address?",
+    "Mula pa noong Disyembre 2020 ang listahan ng contact at maaaring nagbago na ang ilan. Tingnan ang website ng munisipyo."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Sumulat sa munisipyo",
+  "categories": [
+   "Lubak o sirang kalsada",
+   "Sirang ilaw sa kalye",
+   "Kalat o basura",
+   "Tubig o imburnal",
+   "Luntiang lugar o delikadong puno",
+   "Mga pagala-galang hayop",
+   "Ibang problema"
+  ]
+ }
+}
