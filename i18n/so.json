@@ -1,0 +1,53 @@
+{
+ "tagline": "u qor xarunta degmada",
+ "singular": "Xarunta degmada",
+ "fields": {
+  "email": "Iimayl",
+  "phone": "Telefoon",
+  "website": "Mareeg",
+  "opening_hours": "Saacadaha"
+ },
+ "reports": {
+  "ok": "✅ Faahfaahin sax ah",
+  "wrong": "✏️ Faahfaahin khaldan",
+  "missing": "❌ Halkaas ma yaal"
+ },
+ "landing": {
+  "headline": "Dhibaato ma aragtay? U sheeg xarunta degmada.",
+  "lead": "Bar ku dhig khariidadda, sheeg waxa khaldan, app-kuna wuxuu diyaarinayaa iimayl loo dirayo xarunta degmada ee masuulka ka ah goobtaas (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Adigaa diraya",
+    "Wuxuu ka baxaa barnaamijkaaga boostada, jawaabtuna adiga ayay kuu imanaysaa."
+   ],
+   [
+    "🔐",
+    "Dhexdhexaadiye ma jiro",
+    "Xarunta degmada waxaa laga helaa telefoonkaaga; qoraalkaaga iyo magacaaga marna noma soo gaaraan."
+   ]
+  ],
+  "faq": [
+   [
+    "Jawaabtu intee bay qaadataa?",
+    "Sharciga cabashooyinka ee Romania (OG 27/2002) guud ahaan wuxuu ogol yahay 30 maalmood. Codso lambarka diiwaangelinta. Cabashooyinka aan magaca lahayn waa la iska indhatiraa."
+   ],
+   [
+    "Cinwaannadu ma sax baa?",
+    "Liiska xiriirku wuxuu taariikhdiisu tahay December 2020, qaarna waa laga yaabaa inay isbeddeleen. Eeg mareegta xarunta degmada."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "U qor xarunta degmada",
+  "categories": [
+   "God ama waddo dhaawacan",
+   "Laydhka waddada oo jaban",
+   "Qashin ama haraa",
+   "Biyo ama bulaacad",
+   "Meel cagaaran ama geed khatar ah",
+   "Xayawaan daadsan",
+   "Dhibaato kale"
+  ]
+ }
+}

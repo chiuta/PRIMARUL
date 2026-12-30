@@ -1,0 +1,53 @@
+{
+ "tagline": "bələdiyyəyə yazın",
+ "singular": "Bələdiyyə",
+ "fields": {
+  "email": "E-poçt",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "opening_hours": "İş saatları"
+ },
+ "reports": {
+  "ok": "✅ Məlumat düzgündür",
+  "wrong": "✏️ Məlumat səhvdir",
+  "missing": "❌ Orada yoxdur"
+ },
+ "landing": {
+  "headline": "Problem görmüsünüz? Bələdiyyəyə bildirin.",
+  "lead": "Xəritədə nöqtə qoyun, nəyin səhv olduğunu yazın və tətbiq həmin yerə cavabdeh bələdiyyəyə e-məktub hazırlayacaq (Rumıniya).",
+  "cards": [
+   [
+    "✉️",
+    "Siz göndərirsiniz",
+    "Məktub öz poçt proqramınızdan gedir və cavab sizə gəlir."
+   ],
+   [
+    "🔐",
+    "Vasitəçi yoxdur",
+    "Bələdiyyə telefonunuzda tapılır; mətniniz və adınız heç vaxt bizə çatmır."
+   ]
+  ],
+  "faq": [
+   [
+    "Cavab nə qədər çəkir?",
+    "Rumıniyanın müraciətlər haqqında qanunu (OG 27/2002) adətən 30 gün vaxt verir. Qeydiyyat nömrəsi istəyin. Anonim müraciətlərə baxılmır."
+   ],
+   [
+    "Ünvanlar düzgündürmü?",
+    "Əlaqə siyahısı 2020-ci ilin dekabrına aiddir və bəzi ünvanlar dəyişmiş ola bilər. Bələdiyyənin veb-saytını yoxlayın."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Bələdiyyəyə yazın",
+  "categories": [
+   "Çuxur və ya zədələnmiş yol",
+   "Xarab küçə işığı",
+   "Zibil və ya tullantı",
+   "Su və ya kanalizasiya",
+   "Yaşıllıq sahəsi və ya təhlükəli ağac",
+   "Sahibsiz heyvanlar",
+   "Başqa problem"
+  ]
+ }
+}

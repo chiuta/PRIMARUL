@@ -1,0 +1,53 @@
+{
+ "tagline": "ji şaredariyê re binivîse",
+ "singular": "Şaredarî",
+ "fields": {
+  "email": "E-name",
+  "phone": "Telefon",
+  "website": "Malper",
+  "opening_hours": "Demjimêr"
+ },
+ "reports": {
+  "ok": "✅ Agahiyên rast",
+  "wrong": "✏️ Agahiyên xelet",
+  "missing": "❌ Li wir tune"
+ },
+ "landing": {
+  "headline": "Te pirsgirêkek dît? Ji şaredariyê re bêje.",
+  "lead": "Xalekê deyne ser nexşeyê, bêje çi xelet e, û sepan ji bo şaredariya berpirsiyara wî cihî e-nameyekê amade dike (Romanya).",
+  "cards": [
+   [
+    "✉️",
+    "Ji aliyê te ve tê şandin",
+    "Ew ji bernameya te ya e-nameyan diçe û bersiv ji te re tê."
+   ],
+   [
+    "🔐",
+    "Bê navbeynkar",
+    "Şaredarî di telefona te de tê dîtin; nivîs û navê te qet nagihîjin me."
+   ]
+  ],
+  "faq": [
+   [
+    "Bersiv çiqas dom dike?",
+    "Qanûna romanî ya daxwaznameyan (OG 27/2002) bi giştî 30 rojan dide. Hejmara tomarkirinê bixwaze. Daxwaznameyên bênav nayên hesibandin."
+   ],
+   [
+    "Navnîşan rast in?",
+    "Lîsteya têkiliyan ji Kanûna 2020an e û dibe ku hin ji wan guherîbin. Li malpera şaredariyê binêre."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Ji şaredariyê re binivîse",
+  "categories": [
+   "Çal an rêya xerabûyî",
+   "Çiraya kolanê şikestiye",
+   "Gemar an zibil",
+   "Av an kanalîzasyon",
+   "Qada kesk an dara xeternak",
+   "Heywanên bêxwedî",
+   "Pirsgirêkeke din"
+  ]
+ }
+}

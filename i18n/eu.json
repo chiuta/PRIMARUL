@@ -1,0 +1,53 @@
+{
+ "tagline": "idatzi udaletxera",
+ "singular": "Udaletxea",
+ "fields": {
+  "email": "Helbide elektronikoa",
+  "phone": "Telefonoa",
+  "website": "Webgunea",
+  "opening_hours": "Ordutegia"
+ },
+ "reports": {
+  "ok": "✅ Datu zuzenak",
+  "wrong": "✏️ Datu okerrak",
+  "missing": "❌ Ez dago hor"
+ },
+ "landing": {
+  "headline": "Arazoren bat ikusi duzu? Esan udaletxeari.",
+  "lead": "Jarri puntu bat mapan, esan zer dagoen gaizki, eta aplikazioak mezu elektroniko bat prestatzen du leku horren ardura duen udaletxearentzat (Errumania).",
+  "cards": [
+   [
+    "✉️",
+    "Zuk bidalia",
+    "Zure posta-programatik ateratzen da eta erantzuna zuri iristen zaizu."
+   ],
+   [
+    "🔐",
+    "Bitartekaririk gabe",
+    "Udaletxea zure telefonoan bilatzen da; zure testua eta izena ez dira inoiz guregana iristen."
+   ]
+  ],
+  "faq": [
+   [
+    "Zenbat behar du erantzunak?",
+    "Errumaniako eskaera-legeak (OG 27/2002) oro har 30 egun ematen ditu. Eskatu erregistro-zenbakia. Eskaera anonimoak ez dira kontuan hartzen."
+   ],
+   [
+    "Zuzenak dira helbideak?",
+    "Harremanen zerrenda 2020ko abendukoa da eta baliteke batzuk aldatu izana. Begiratu udaletxearen webgunea."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Idatzi udaletxera",
+  "categories": [
+   "Zuloa edo errepide hondatua",
+   "Kale-argia hautsita",
+   "Zaborra edo hondakinak",
+   "Ura edo estolderia",
+   "Gune berdea edo zuhaitz arriskutsua",
+   "Abandonatutako animaliak",
+   "Beste arazo bat"
+  ]
+ }
+}

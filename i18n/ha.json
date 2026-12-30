@@ -1,0 +1,53 @@
+{
+ "tagline": "rubuta zuwa ofishin gari",
+ "singular": "Ofishin gari",
+ "fields": {
+  "email": "Imel",
+  "phone": "Waya",
+  "website": "Shafin yanar gizo",
+  "opening_hours": "Lokutan aiki"
+ },
+ "reports": {
+  "ok": "✅ Bayanai daidai ne",
+  "wrong": "✏️ Bayanai ba daidai ba",
+  "missing": "❌ Ba ya nan"
+ },
+ "landing": {
+  "headline": "Ka ga matsala? Sanar da ofishin gari.",
+  "lead": "Sa alama a taswira, faɗi abin da bai yi daidai ba, sai manhajar ta shirya imel zuwa ofishin gari da ke kula da wurin (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Kai ne ke aikawa",
+    "Yana fita daga manhajar imel ɗinka kuma amsar tana zuwa gare ka."
+   ],
+   [
+    "🔐",
+    "Babu ɗan tsakiya",
+    "Ana gano ofishin gari a kan wayarka; rubutunka da sunanka ba sa kaiwa gare mu."
+   ]
+  ],
+  "faq": [
+   [
+    "Yaya tsawon lokacin amsa yake?",
+    "Dokar ƙorafi ta Romania (OG 27/2002) gabaɗaya tana ba da kwanaki 30. Nemi lambar rajista. Ana watsi da ƙorafin da ba suna."
+   ],
+   [
+    "Adiresoshin daidai ne?",
+    "Jerin bayanan tuntuɓa na Disamba 2020 ne, wasu na iya canzawa. Duba shafin yanar gizon ofishin gari."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Rubuta zuwa ofishin gari",
+  "categories": [
+   "Rami ko hanya da ta lalace",
+   "Fitilar titi ta lalace",
+   "Shara ko bola",
+   "Ruwa ko magudanar ƙazanta",
+   "Wurin kore ko bishiya mai haɗari",
+   "Dabbobi masu yawo",
+   "Wata matsala"
+  ]
+ }
+}

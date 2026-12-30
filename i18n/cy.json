@@ -1,0 +1,53 @@
+{
+ "tagline": "ysgrifennu at neuadd y dref",
+ "singular": "Neuadd y dref",
+ "fields": {
+  "email": "E-bost",
+  "phone": "Ffôn",
+  "website": "Gwefan",
+  "opening_hours": "Oriau"
+ },
+ "reports": {
+  "ok": "✅ Manylion cywir",
+  "wrong": "✏️ Manylion anghywir",
+  "missing": "❌ Ddim yno"
+ },
+ "landing": {
+  "headline": "Wedi gweld problem? Dywedwch wrth neuadd y dref.",
+  "lead": "Rhowch bwynt ar y map, dywedwch beth sydd o'i le, ac mae'r ap yn paratoi e-bost at neuadd y dref sy'n gyfrifol am y lle hwnnw (Rwmania).",
+  "cards": [
+   [
+    "✉️",
+    "Chi sy'n anfon",
+    "Mae'n mynd o'ch rhaglen e-bost eich hun a daw'r ateb atoch chi."
+   ],
+   [
+    "🔐",
+    "Dim dyn canol",
+    "Canfyddir neuadd y dref ar eich ffôn; nid yw eich testun na'ch enw byth yn ein cyrraedd ni."
+   ]
+  ],
+  "faq": [
+   [
+    "Pa mor hir yw'r aros am ateb?",
+    "Mae cyfraith deisebau Rwmania (OG 27/2002) yn caniatáu 30 diwrnod fel arfer. Gofynnwch am rif cofrestru. Anwybyddir deisebau dienw."
+   ],
+   [
+    "Ydy'r cyfeiriadau'n gywir?",
+    "Mae'r rhestr gyswllt yn dyddio o Ragfyr 2020 a gall rhai fod wedi newid. Edrychwch ar wefan neuadd y dref."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Ysgrifennu at neuadd y dref",
+  "categories": [
+   "Twll yn y ffordd neu ffordd wedi'i difrodi",
+   "Golau stryd wedi torri",
+   "Sbwriel neu wastraff",
+   "Dŵr neu garthffosiaeth",
+   "Man gwyrdd neu goeden beryglus",
+   "Anifeiliaid crwydr",
+   "Problem arall"
+  ]
+ }
+}

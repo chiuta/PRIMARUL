@@ -1,0 +1,53 @@
+{
+ "tagline": "hokimlikka yozing",
+ "singular": "Hokimlik",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "opening_hours": "Ish vaqti"
+ },
+ "reports": {
+  "ok": "✅ Maʼlumotlar toʻgʻri",
+  "wrong": "✏️ Maʼlumotlar notoʻgʻri",
+  "missing": "❌ U yerda yoʻq"
+ },
+ "landing": {
+  "headline": "Muammo koʻrdingizmi? Hokimlikka ayting.",
+  "lead": "Xaritada nuqta qoʻying, nima notoʻgʻriligini yozing va ilova shu joyga masʼul hokimlikka e-mail tayyorlaydi (Ruminiya).",
+  "cards": [
+   [
+    "✉️",
+    "Siz yuborasiz",
+    "Xat oʻz pochta dasturingizdan ketadi va javob sizga keladi."
+   ],
+   [
+    "🔐",
+    "Vositachisiz",
+    "Hokimlik telefoningizning oʻzida aniqlanadi; matningiz va ismingiz bizga hech qachon yetib kelmaydi."
+   ]
+  ],
+  "faq": [
+   [
+    "Javob qancha vaqtda keladi?",
+    "Ruminiyaning murojaatlar toʻgʻrisidagi qonuni (OG 27/2002) odatda 30 kun beradi. Roʻyxatga olish raqamini soʻrang. Anonim murojaatlar eʼtiborga olinmaydi."
+   ],
+   [
+    "Manzillar toʻgʻrimi?",
+    "Aloqa roʻyxati 2020-yil dekabriga oid, baʼzilari oʻzgargan boʻlishi mumkin. Hokimlik veb-saytini tekshiring."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Hokimlikka yozing",
+  "categories": [
+   "Yoʻldagi chuqur yoki shikastlangan yoʻl",
+   "Buzilgan koʻcha chirogʻi",
+   "Axlat yoki chiqindi",
+   "Suv yoki kanalizatsiya",
+   "Yashil hudud yoki xavfli daraxt",
+   "Qarovsiz hayvonlar",
+   "Boshqa muammo"
+  ]
+ }
+}

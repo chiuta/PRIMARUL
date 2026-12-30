@@ -1,0 +1,53 @@
+{
+ "tagline": "un d'Gemeng schreiwen",
+ "singular": "Gemengenhaus",
+ "fields": {
+  "email": "E-Mail",
+  "phone": "Telefon",
+  "website": "Website",
+  "opening_hours": "Ëffnungszäiten"
+ },
+ "reports": {
+  "ok": "✅ Richteg Donnéeën",
+  "wrong": "✏️ Falsch Donnéeën",
+  "missing": "❌ Net do"
+ },
+ "landing": {
+  "headline": "E Problem gesinn? Sot der Gemeng Bescheed.",
+  "lead": "Setzt e Punkt op d'Kaart, sot, wat net an der Rei ass, an d'App preparéiert eng E-Mail un d'Gemeng, déi fir déi Plaz zoustänneg ass (Rumänien).",
+  "cards": [
+   [
+    "✉️",
+    "Vun Iech geschéckt",
+    "Se geet aus Ärem eegene Mailprogramm fort an d'Äntwert kënnt bei Iech."
+   ],
+   [
+    "🔐",
+    "Keen Tëschemann",
+    "D'Gemeng gëtt op Ärem Telefon fonnt; Ären Text an Ären Numm komme ni bei eis un."
+   ]
+  ],
+  "faq": [
+   [
+    "Wéi laang dauert d'Äntwert?",
+    "Dat rumänescht Petitiounsgesetz (OG 27/2002) erlaabt am Allgemengen 30 Deeg. Frot eng Registratiounsnummer. Anonym Petitioune ginn ignoréiert."
+   ],
+   [
+    "Sinn d'Adresse richteg?",
+    "D'Kontaktlëscht ass vum Dezember 2020 a verschiddener kënne geännert hunn. Kuckt um Website vun der Gemeng."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Un d'Gemeng schreiwen",
+  "categories": [
+   "Lach an der Strooss oder beschiedegt Strooss",
+   "Stroosseluucht futti",
+   "Dreck oder Offall",
+   "Waasser oder Kanalisatioun",
+   "Gréngfläch oder geféierleche Bam",
+   "Streunend Déieren",
+   "En anere Problem"
+  ]
+ }
+}

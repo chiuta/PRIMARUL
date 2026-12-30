@@ -1,0 +1,53 @@
+{
+ "tagline": "escribe ao concello",
+ "singular": "Concello",
+ "fields": {
+  "email": "Correo electrónico",
+  "phone": "Teléfono",
+  "website": "Sitio web",
+  "opening_hours": "Horario"
+ },
+ "reports": {
+  "ok": "✅ Datos correctos",
+  "wrong": "✏️ Datos erróneos",
+  "missing": "❌ Non está"
+ },
+ "landing": {
+  "headline": "Viches un problema? Cóntallo ao concello.",
+  "lead": "Pon un punto no mapa, di o que está mal e a aplicación prepara un correo para o concello responsable dese lugar (Romanía).",
+  "cards": [
+   [
+    "✉️",
+    "Envíalo ti",
+    "Sae do teu propio programa de correo e a resposta chégache a ti."
+   ],
+   [
+    "🔐",
+    "Sen intermediarios",
+    "O concello búscase no teu teléfono; o teu texto e o teu nome nunca chegan a nós."
+   ]
+  ],
+  "faq": [
+   [
+    "Canto tarda a resposta?",
+    "A lei de peticións romanesa (OG 27/2002) permite en xeral 30 días. Pide un número de rexistro. As peticións anónimas ignóranse."
+   ],
+   [
+    "Son correctos os enderezos?",
+    "A lista de contactos é de decembro de 2020 e algúns poden ter cambiado. Consulta o sitio web do concello."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Escribir ao concello",
+  "categories": [
+   "Fochanca ou estrada danada",
+   "Farola avariada",
+   "Lixo ou residuos",
+   "Auga ou saneamento",
+   "Zona verde ou árbore perigosa",
+   "Animais abandonados",
+   "Outro problema"
+  ]
+ }
+}

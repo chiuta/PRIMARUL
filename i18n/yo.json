@@ -1,0 +1,53 @@
+{
+ "tagline": "kọ̀wé sí gbọ̀ngàn ìlú",
+ "singular": "Gbọ̀ngàn ìlú",
+ "fields": {
+  "email": "Ímeèlì",
+  "phone": "Fóònù",
+  "website": "Ojúlé wẹ́ẹ̀bù",
+  "opening_hours": "Àwọn wákàtí"
+ },
+ "reports": {
+  "ok": "✅ Àlàyé tó tọ́",
+  "wrong": "✏️ Àlàyé tí kò tọ́",
+  "missing": "❌ Kò sí níbẹ̀"
+ },
+ "landing": {
+  "headline": "Ṣé o rí ìṣòro kan? Sọ fún gbọ̀ngàn ìlú.",
+  "lead": "Fi ojú-ibi kan sórí máàpù, sọ ohun tí kò dára, áàpù náà yóò sì pèsè ímeèlì sí gbọ̀ngàn ìlú tó ń ṣàkóso ibẹ̀ (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Ìwọ ni olùfiránṣẹ́",
+    "Ó ń lọ láti inú ètò ímeèlì tìrẹ, èsì sì ń wá sọ́dọ̀ rẹ."
+   ],
+   [
+    "🔐",
+    "Kò sí alárinà",
+    "Orí fóònù rẹ ni a ti ń wá gbọ̀ngàn ìlú náà; ọ̀rọ̀ rẹ àti orúkọ rẹ kì í dé ọ̀dọ̀ wa."
+   ]
+  ],
+  "faq": [
+   [
+    "Báwo ni èsì ṣe máa ń pẹ́ tó?",
+    "Òfin ìwé ẹ̀bẹ̀ ti Romania (OG 27/2002) sábà máa ń fàyè gba ọjọ́ 30. Béèrè nọ́mbà ìforúkọsílẹ̀. A kì í ka àwọn ìwé ẹ̀bẹ̀ tí kò ní orúkọ sí."
+   ],
+   [
+    "Ṣé àwọn àdírẹ́sì náà tọ́?",
+    "Àkójọ ìkànsí náà jẹ́ ti oṣù Kejìlá 2020, àwọn kan sì lè ti yípadà. Wo ojúlé wẹ́ẹ̀bù gbọ̀ngàn ìlú."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Kọ̀wé sí gbọ̀ngàn ìlú",
+  "categories": [
+   "Kòtò lójú ọ̀nà tàbí ọ̀nà tó bàjẹ́",
+   "Iná òpópónà bàjẹ́",
+   "Ìdọ̀tí tàbí pàǹtírí",
+   "Omi tàbí omi ìdọ̀tí",
+   "Àyè aláwọ̀ ewé tàbí igi tó léwu",
+   "Àwọn ẹranko tí kò ní olówó",
+   "Ìṣòro mìíràn"
+  ]
+ }
+}

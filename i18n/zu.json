@@ -1,0 +1,53 @@
+{
+ "tagline": "bhalela ihholo ledolobha",
+ "singular": "Ihholo ledolobha",
+ "fields": {
+  "email": "I-imeyili",
+  "phone": "Ucingo",
+  "website": "Iwebhusayithi",
+  "opening_hours": "Amahora"
+ },
+ "reports": {
+  "ok": "✅ Imininingwane ilungile",
+  "wrong": "✏️ Imininingwane ayilungile",
+  "missing": "❌ Ayikho lapho"
+ },
+ "landing": {
+  "headline": "Ubone inkinga? Tshela ihholo ledolobha.",
+  "lead": "Beka iphuzu emephini, usho ukuthi yini engalungile, bese i-app ilungisa i-imeyili eya ehholo ledolobha elibhekele leyo ndawo (eRomania).",
+  "cards": [
+   [
+    "✉️",
+    "Ithunyelwa nguwe",
+    "Iphuma ohlelweni lwakho lwe-imeyili futhi impendulo iza kuwe."
+   ],
+   [
+    "🔐",
+    "Akukho muntu ophakathi",
+    "Ihholo ledolobha litholakala ocingweni lwakho; umbhalo wakho negama lakho akusoze kwafika kithi."
+   ]
+  ],
+  "faq": [
+   [
+    "Impendulo ithatha isikhathi esingakanani?",
+    "Umthetho waseRomania wezikhalazo (OG 27/2002) ngokuvamile uvumela izinsuku ezingu-30. Cela inombolo yokubhalisa. Izikhalazo ezingenagama azinakwa."
+   ],
+   [
+    "Ingabe amakheli alungile?",
+    "Uhlu lwemininingwane yokuxhumana lungoluka-December 2020 futhi eminye kungenzeka isishintshile. Hlola iwebhusayithi yehholo ledolobha."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Bhalela ihholo ledolobha",
+  "categories": [
+   "Umgodi noma umgwaqo olimele",
+   "Isibani somgwaqo esiphukile",
+   "Udoti noma imfucuza",
+   "Amanzi noma indle",
+   "Indawo eluhlaza noma isihlahla esiyingozi",
+   "Izilwane ezizulazulayo",
+   "Enye inkinga"
+  ]
+ }
+}

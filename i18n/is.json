@@ -1,0 +1,53 @@
+{
+ "tagline": "skrifaðu ráðhúsinu",
+ "singular": "Ráðhús",
+ "fields": {
+  "email": "Tölvupóstur",
+  "phone": "Sími",
+  "website": "Vefsíða",
+  "opening_hours": "Opnunartími"
+ },
+ "reports": {
+  "ok": "✅ Réttar upplýsingar",
+  "wrong": "✏️ Rangar upplýsingar",
+  "missing": "❌ Ekki þarna"
+ },
+ "landing": {
+  "headline": "Sástu vandamál? Láttu ráðhúsið vita.",
+  "lead": "Settu punkt á kortið, segðu hvað er að, og appið útbýr tölvupóst til ráðhússins sem ber ábyrgð á þeim stað (Rúmenía).",
+  "cards": [
+   [
+    "✉️",
+    "Þú sendir",
+    "Pósturinn fer úr þínu eigin póstforriti og svarið berst til þín."
+   ],
+   [
+    "🔐",
+    "Enginn milliliður",
+    "Ráðhúsið er fundið í símanum þínum; textinn þinn og nafnið berast aldrei til okkar."
+   ]
+  ],
+  "faq": [
+   [
+    "Hve langan tíma tekur að fá svar?",
+    "Rúmensk lög um erindi til stjórnvalda (OG 27/2002) gefa almennt 30 daga frest. Biddu um málsnúmer. Nafnlaus erindi eru hunsuð."
+   ],
+   [
+    "Eru netföngin rétt?",
+    "Tengiliðalistinn er frá desember 2020 og sumt kann að hafa breyst. Skoðaðu vefsíðu ráðhússins."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Skrifa ráðhúsinu",
+  "categories": [
+   "Hola í vegi eða skemmd gata",
+   "Bilað götuljós",
+   "Rusl eða úrgangur",
+   "Vatn eða fráveita",
+   "Grænt svæði eða hættulegt tré",
+   "Lausagöngudýr",
+   "Annað vandamál"
+  ]
+ }
+}
