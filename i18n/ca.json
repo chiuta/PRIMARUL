@@ -1,0 +1,53 @@
+{
+ "tagline": "escriviu a l'ajuntament",
+ "singular": "Ajuntament",
+ "fields": {
+  "email": "Correu electrònic",
+  "phone": "Telèfon",
+  "website": "Lloc web",
+  "opening_hours": "Horari"
+ },
+ "reports": {
+  "ok": "✅ Dades correctes",
+  "wrong": "✏️ Dades errònies",
+  "missing": "❌ No hi és"
+ },
+ "landing": {
+  "headline": "Heu vist un problema? Digueu-ho a l'ajuntament.",
+  "lead": "Poseu un punt al mapa, expliqueu què passa i l'aplicació prepara un correu a l'ajuntament responsable del lloc (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "L'envieu vosaltres",
+    "Surt del vostre programa de correu i la resposta us arriba a vosaltres."
+   ],
+   [
+    "🔐",
+    "Sense intermediaris",
+    "L'ajuntament es troba al vostre telèfon; el text i el nom no ens arriben mai."
+   ]
+  ],
+  "faq": [
+   [
+    "Quant triguen a respondre?",
+    "La llei romanesa de peticions (OG 27/2002) dona en general 30 dies. Demaneu el número de registre. Les peticions anònimes s'ignoren."
+   ],
+   [
+    "Les adreces són correctes?",
+    "La llista de contactes és de desembre del 2020 i algunes poden haver canviat. Comproveu el web de l'ajuntament."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Escriure a l'ajuntament",
+  "categories": [
+   "Sot o carrer malmès",
+   "Fanal avariat",
+   "Escombraries",
+   "Aigua o clavegueram",
+   "Zona verda o arbre perillós",
+   "Animals abandonats",
+   "Un altre problema"
+  ]
+ }
+}
