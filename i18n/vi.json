@@ -1,0 +1,53 @@
+{
+ "tagline": "viết cho tòa thị chính",
+ "singular": "Tòa thị chính",
+ "fields": {
+  "email": "Email",
+  "phone": "Điện thoại",
+  "website": "Trang web",
+  "opening_hours": "Giờ mở cửa"
+ },
+ "reports": {
+  "ok": "✅ Thông tin đúng",
+  "wrong": "✏️ Thông tin sai",
+  "missing": "❌ Không có ở đó"
+ },
+ "landing": {
+  "headline": "Thấy vấn đề? Hãy báo tòa thị chính.",
+  "lead": "Đặt một điểm trên bản đồ, nêu điều chưa ổn, ứng dụng sẽ soạn email gửi tòa thị chính phụ trách nơi đó (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Do bạn gửi",
+    "Thư đi từ chương trình thư của bạn và câu trả lời đến với bạn."
+   ],
+   [
+    "🔐",
+    "Không qua trung gian",
+    "Tòa thị chính được tìm ngay trên điện thoại; nội dung và tên của bạn không bao giờ đến chỗ chúng tôi."
+   ]
+  ],
+  "faq": [
+   [
+    "Bao lâu thì được trả lời?",
+    "Luật kiến nghị của Romania (OG 27/2002) thường cho phép 30 ngày. Hãy xin số đăng ký. Đơn nặc danh bị bỏ qua."
+   ],
+   [
+    "Địa chỉ có đúng không?",
+    "Danh bạ từ tháng 12 năm 2020 nên một số có thể đã đổi. Hãy xem trang web của tòa thị chính."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Viết cho tòa thị chính",
+  "categories": [
+   "Ổ gà hoặc đường hỏng",
+   "Đèn đường hỏng",
+   "Rác thải",
+   "Nước hoặc cống thoát",
+   "Mảng xanh hoặc cây nguy hiểm",
+   "Động vật đi lạc",
+   "Vấn đề khác"
+  ]
+ }
+}
