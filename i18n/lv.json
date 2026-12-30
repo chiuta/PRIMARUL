@@ -1,0 +1,53 @@
+{
+ "tagline": "raksti pašvaldībai",
+ "singular": "Pašvaldība",
+ "fields": {
+  "email": "E-pasts",
+  "phone": "Tālrunis",
+  "website": "Tīmekļa vietne",
+  "opening_hours": "Darba laiks"
+ },
+ "reports": {
+  "ok": "✅ Dati pareizi",
+  "wrong": "✏️ Dati nepareizi",
+  "missing": "❌ Tur nav"
+ },
+ "landing": {
+  "headline": "Pamanīji problēmu? Pasaki pašvaldībai.",
+  "lead": "Atzīmē punktu kartē, apraksti, kas nav kārtībā, un lietotne sagatavos e-pastu atbildīgajai pašvaldībai (Rumānija).",
+  "cards": [
+   [
+    "✉️",
+    "Sūti tu pats",
+    "Vēstule aiziet no tavas e-pasta programmas, un atbilde nāk tev."
+   ],
+   [
+    "🔐",
+    "Bez starpnieka",
+    "Pašvaldība tiek noteikta tavā tālrunī; teksts un vārds līdz mums nenonāk."
+   ]
+  ],
+  "faq": [
+   [
+    "Cik ilgi gaidīt atbildi?",
+    "Rumānijas iesniegumu likums (OG 27/2002) parasti dod 30 dienas. Palūdz reģistrācijas numuru. Anonīmus iesniegumus neizskata."
+   ],
+   [
+    "Vai adreses ir pareizas?",
+    "Kontaktu saraksts ir no 2020. gada decembra, un daži var būt mainījušies. Pārbaudi pašvaldības vietnē."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Raksti pašvaldībai",
+  "categories": [
+   "Bedre vai bojāts ceļš",
+   "Bojāts ielas apgaismojums",
+   "Atkritumi",
+   "Ūdensvads vai kanalizācija",
+   "Apstādījumi vai bīstams koks",
+   "Klaiņojoši dzīvnieki",
+   "Cita problēma"
+  ]
+ }
+}

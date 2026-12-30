@@ -1,0 +1,53 @@
+{
+ "tagline": "parašykite savivaldybei",
+ "singular": "Savivaldybė",
+ "fields": {
+  "email": "El. paštas",
+  "phone": "Telefonas",
+  "website": "Svetainė",
+  "opening_hours": "Darbo laikas"
+ },
+ "reports": {
+  "ok": "✅ Duomenys teisingi",
+  "wrong": "✏️ Duomenys neteisingi",
+  "missing": "❌ Ten nėra"
+ },
+ "landing": {
+  "headline": "Pastebėjote problemą? Praneškite savivaldybei.",
+  "lead": "Pažymėkite tašką žemėlapyje, aprašykite, kas negerai, ir programėlė paruoš laišką atsakingai savivaldybei (Rumunija).",
+  "cards": [
+   [
+    "✉️",
+    "Siunčiate patys",
+    "Laiškas iškeliauja iš jūsų pašto programos, o atsakymas grįžta jums."
+   ],
+   [
+    "🔐",
+    "Be tarpininkų",
+    "Savivaldybė nustatoma jūsų telefone; tekstas ir vardas mūsų nepasiekia."
+   ]
+  ],
+  "faq": [
+   [
+    "Kiek laukti atsakymo?",
+    "Rumunijos peticijų įstatymas (OG 27/2002) paprastai suteikia 30 dienų. Paprašykite registracijos numerio. Anoniminiai kreipimaisi ignoruojami."
+   ],
+   [
+    "Ar adresai teisingi?",
+    "Kontaktų sąrašas 2020 m. gruodžio, kai kurie galėjo pasikeisti. Patikrinkite savivaldybės svetainėje."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Parašykite savivaldybei",
+  "categories": [
+   "Duobė ar apgadintas kelias",
+   "Sugedęs gatvės šviestuvas",
+   "Šiukšlės ar atliekos",
+   "Vandentiekis ar nuotekos",
+   "Želdiniai ar pavojingas medis",
+   "Benamiai gyvūnai",
+   "Kita problema"
+  ]
+ }
+}

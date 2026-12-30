@@ -1,0 +1,53 @@
+{
+ "tagline": "skriv til kommunen",
+ "singular": "Rådhus",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefon",
+  "website": "Hjemmeside",
+  "opening_hours": "Åbningstider"
+ },
+ "reports": {
+  "ok": "✅ Korrekte oplysninger",
+  "wrong": "✏️ Forkerte oplysninger",
+  "missing": "❌ Ikke dér"
+ },
+ "landing": {
+  "headline": "Set et problem? Fortæl det til kommunen.",
+  "lead": "Sæt et punkt på kortet, beskriv fejlen, og appen forbereder en e-mail til den kommune, der har ansvaret for stedet (Rumænien).",
+  "cards": [
+   [
+    "✉️",
+    "Du sender den selv",
+    "Den går fra dit eget mailprogram, og svaret kommer til dig."
+   ],
+   [
+    "🔐",
+    "Intet mellemled",
+    "Kommunen findes på din telefon; din tekst og dit navn når aldrig frem til os."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvor lang tid går der før svar?",
+    "Den rumænske lov om henvendelser (OG 27/2002) giver som regel 30 dage. Bed om et journalnummer. Anonyme henvendelser ignoreres."
+   ],
+   [
+    "Er adresserne rigtige?",
+    "Kontaktlisten er fra december 2020, og noget kan være ændret. Tjek kommunens hjemmeside."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Skriv til kommunen",
+  "categories": [
+   "Hul eller beskadiget vej",
+   "Defekt gadelampe",
+   "Affald",
+   "Vand eller kloak",
+   "Grønt område eller farligt træ",
+   "Herreløse dyr",
+   "Andet problem"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "tagline": "ikteb lill-muniċipju",
+ "singular": "Muniċipju",
+ "fields": {
+  "email": "Email",
+  "phone": "Telefon",
+  "website": "Sit web",
+  "opening_hours": "Ħinijiet"
+ },
+ "reports": {
+  "ok": "✅ Dettalji korretti",
+  "wrong": "✏️ Dettalji żbaljati",
+  "missing": "❌ Mhux hemm"
+ },
+ "landing": {
+  "headline": "Rajt problema? Għid lill-muniċipju.",
+  "lead": "Immarka punt fuq il-mappa, għid x’hemm ħażin, u l-app tħejji email lill-muniċipju responsabbli għal dak il-post (Rumanija).",
+  "cards": [
+   [
+    "✉️",
+    "Tibgħatha int",
+    "Titlaq mill-programm tal-email tiegħek u t-tweġiba tasal għandek."
+   ],
+   [
+    "🔐",
+    "Bla intermedjarju",
+    "Il-muniċipju jinstab fuq it-telefon tiegħek; it-test u ismek qatt ma jaslu għandna."
+   ]
+  ],
+  "faq": [
+   [
+    "Kemm iddum it-tweġiba?",
+    "Il-liġi Rumena tal-petizzjonijiet (OG 27/2002) ġeneralment tagħti 30 jum. Itlob numru ta’ reġistrazzjoni. Petizzjonijiet anonimi jiġu injorati."
+   ],
+   [
+    "L-indirizzi korretti?",
+    "Il-lista tal-kuntatti hija ta’ Diċembru 2020 u xi wħud setgħu nbidlu. Iċċekkja s-sit tal-muniċipju."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Ikteb lill-muniċipju",
+  "categories": [
+   "Ħofra jew triq bil-ħsara",
+   "Dawl tat-triq miksur",
+   "Żibel jew skart",
+   "Ilma jew drenaġġ",
+   "Spazju aħdar jew siġra perikoluża",
+   "Annimali mitlufa",
+   "Problema oħra"
+  ]
+ }
+}

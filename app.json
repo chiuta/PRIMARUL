@@ -7,7 +7,7 @@
   "color": "#1a4d8f",
   "data": "https://chiuta.ro/vatra-date/primarul/",
   "tag": "vatra-primarul",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "fields": {
     "email": "E-mail",
     "phone": "Telefon",

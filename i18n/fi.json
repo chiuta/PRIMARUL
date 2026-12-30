@@ -1,0 +1,53 @@
+{
+ "tagline": "kirjoita kunnalle",
+ "singular": "Kunnantalo",
+ "fields": {
+  "email": "Sähköposti",
+  "phone": "Puhelin",
+  "website": "Verkkosivu",
+  "opening_hours": "Aukioloajat"
+ },
+ "reports": {
+  "ok": "✅ Tiedot oikein",
+  "wrong": "✏️ Tiedot väärin",
+  "missing": "❌ Ei ole siellä"
+ },
+ "landing": {
+  "headline": "Huomasitko ongelman? Kerro kunnalle.",
+  "lead": "Merkitse piste kartalle, kerro mikä on vialla, ja sovellus valmistelee sähköpostin paikasta vastaavalle kunnalle (Romania).",
+  "cards": [
+   [
+    "✉️",
+    "Lähetät itse",
+    "Viesti lähtee omasta sähköpostiohjelmastasi, ja vastaus tulee sinulle."
+   ],
+   [
+    "🔐",
+    "Ei välikäsiä",
+    "Kunta selvitetään puhelimessasi; tekstisi ja nimesi eivät päädy meille."
+   ]
+  ],
+  "faq": [
+   [
+    "Kauanko vastaus kestää?",
+    "Romanian kirjelmälaki (OG 27/2002) antaa yleensä 30 päivää. Pyydä diaarinumero. Nimettömiä kirjelmiä ei käsitellä."
+   ],
+   [
+    "Ovatko osoitteet oikein?",
+    "Yhteystietoluettelo on joulukuulta 2020, ja osa on voinut muuttua. Tarkista kunnan sivulta."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Kirjoita kunnalle",
+  "categories": [
+   "Kuoppa tai vaurioitunut tie",
+   "Rikkinäinen katuvalo",
+   "Roskat tai jäte",
+   "Vesi tai viemäri",
+   "Viheralue tai vaarallinen puu",
+   "Kulkueläimet",
+   "Muu ongelma"
+  ]
+ }
+}

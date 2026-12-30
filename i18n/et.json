@@ -1,0 +1,53 @@
+{
+ "tagline": "kirjuta vallavalitsusele",
+ "singular": "Vallavalitsus",
+ "fields": {
+  "email": "E-post",
+  "phone": "Telefon",
+  "website": "Veebileht",
+  "opening_hours": "Lahtiolekuajad"
+ },
+ "reports": {
+  "ok": "✅ Andmed õiged",
+  "wrong": "✏️ Andmed valed",
+  "missing": "❌ Pole seal"
+ },
+ "landing": {
+  "headline": "Nägid probleemi? Anna vallale teada.",
+  "lead": "Märgi punkt kaardile, kirjelda viga ja rakendus koostab e-kirja selle koha eest vastutavale omavalitsusele (Rumeenia).",
+  "cards": [
+   [
+    "✉️",
+    "Saadad ise",
+    "Kiri läheb sinu meiliprogrammist ja vastus tuleb sulle."
+   ],
+   [
+    "🔐",
+    "Vahendajat pole",
+    "Omavalitsus leitakse sinu telefonis; sinu tekst ja nimi meieni ei jõua."
+   ]
+  ],
+  "faq": [
+   [
+    "Kui kaua vastust oodata?",
+    "Rumeenia märgukirjade seadus (OG 27/2002) annab üldjuhul 30 päeva. Küsi registreerimisnumbrit. Anonüümseid pöördumisi eiratakse."
+   ],
+   [
+    "Kas aadressid on õiged?",
+    "Kontaktide loend on 2020. aasta detsembrist ja mõni võib olla muutunud. Vaata omavalitsuse veebilehte."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Kirjuta vallale",
+  "categories": [
+   "Auk või katkine tee",
+   "Katkine tänavavalgusti",
+   "Praht või jäätmed",
+   "Vesi või kanalisatsioon",
+   "Haljasala või ohtlik puu",
+   "Hulkuvad loomad",
+   "Muu probleem"
+  ]
+ }
+}

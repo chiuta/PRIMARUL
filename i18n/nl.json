@@ -1,0 +1,53 @@
+{
+ "tagline": "schrijf de gemeente",
+ "singular": "Gemeentehuis",
+ "fields": {
+  "email": "E-mail",
+  "phone": "Telefoon",
+  "website": "Website",
+  "opening_hours": "Openingstijden"
+ },
+ "reports": {
+  "ok": "✅ Gegevens kloppen",
+  "wrong": "✏️ Gegevens fout",
+  "missing": "❌ Niet aanwezig"
+ },
+ "landing": {
+  "headline": "Een probleem gezien? Meld het de gemeente.",
+  "lead": "Zet een punt op de kaart, beschrijf wat er mis is, en de app maakt een e-mail klaar aan de verantwoordelijke gemeente (Roemenië).",
+  "cards": [
+   [
+    "✉️",
+    "Jij verstuurt",
+    "Het gaat via je eigen mailprogramma en het antwoord komt bij jou."
+   ],
+   [
+    "🔐",
+    "Geen tussenpersoon",
+    "De gemeente wordt op je telefoon bepaald; je tekst en naam komen nooit bij ons."
+   ]
+  ],
+  "faq": [
+   [
+    "Hoe lang duurt een antwoord?",
+    "De Roemeense petitiewet (OG 27/2002) geeft meestal 30 dagen. Vraag om een registratienummer. Anonieme verzoeken worden genegeerd."
+   ],
+   [
+    "Kloppen de adressen?",
+    "De contactlijst is van december 2020 en sommige zijn mogelijk veranderd. Kijk op de website van de gemeente."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Schrijf de gemeente",
+  "categories": [
+   "Kuil of beschadigde weg",
+   "Kapotte straatverlichting",
+   "Zwerfvuil of afval",
+   "Water of riolering",
+   "Groen of gevaarlijke boom",
+   "Zwerfdieren",
+   "Ander probleem"
+  ]
+ }
+}

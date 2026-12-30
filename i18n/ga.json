@@ -1,0 +1,53 @@
+{
+ "tagline": "scríobh chuig halla an bhaile",
+ "singular": "Halla an bhaile",
+ "fields": {
+  "email": "Ríomhphost",
+  "phone": "Fón",
+  "website": "Suíomh gréasáin",
+  "opening_hours": "Uaireanta"
+ },
+ "reports": {
+  "ok": "✅ Sonraí cearta",
+  "wrong": "✏️ Sonraí míchearta",
+  "missing": "❌ Níl sé ann"
+ },
+ "landing": {
+  "headline": "An bhfaca tú fadhb? Inis do halla an bhaile.",
+  "lead": "Cuir pointe ar an léarscáil, abair cad atá cearr, agus ullmhóidh an aip ríomhphost chuig an údarás áitiúil atá freagrach (an Rómáin).",
+  "cards": [
+   [
+    "✉️",
+    "Tusa a sheolann",
+    "Téann sé ó do chlár ríomhphoist féin agus tagann an freagra chugatsa."
+   ],
+   [
+    "🔐",
+    "Gan idirghabhálaí",
+    "Aimsítear an t-údarás ar d’fhón; ní shroicheann do théacs ná d’ainm sinn riamh."
+   ]
+  ],
+  "faq": [
+   [
+    "Cá fhad go bhfaighidh mé freagra?",
+    "De ghnáth ceadaíonn dlí achainíocha na Rómáine (OG 27/2002) 30 lá. Iarr uimhir chláraithe. Déantar neamhaird d’achainíocha gan ainm."
+   ],
+   [
+    "An bhfuil na seoltaí ceart?",
+    "Is ó Nollaig 2020 an liosta teagmhála agus d’fhéadfadh cuid acu a bheith athraithe. Seiceáil suíomh an údaráis."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Scríobh chuig halla an bhaile",
+  "categories": [
+   "Poll nó bóthar damáiste",
+   "Lampa sráide briste",
+   "Bruscar nó dramhaíl",
+   "Uisce nó séarachas",
+   "Spás glas nó crann contúirteach",
+   "Ainmhithe fáin",
+   "Fadhb eile"
+  ]
+ }
+}

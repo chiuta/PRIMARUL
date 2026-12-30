@@ -1,0 +1,53 @@
+{
+ "tagline": "skriv till kommunen",
+ "singular": "Kommunhus",
+ "fields": {
+  "email": "E-post",
+  "phone": "Telefon",
+  "website": "Webbplats",
+  "opening_hours": "Öppettider"
+ },
+ "reports": {
+  "ok": "✅ Rätta uppgifter",
+  "wrong": "✏️ Fel uppgifter",
+  "missing": "❌ Finns inte där"
+ },
+ "landing": {
+  "headline": "Sett ett problem? Berätta för kommunen.",
+  "lead": "Sätt en punkt på kartan, beskriv felet, och appen förbereder ett mejl till den ansvariga kommunen (Rumänien).",
+  "cards": [
+   [
+    "✉️",
+    "Du skickar själv",
+    "Det går från ditt eget e-postprogram och svaret kommer till dig."
+   ],
+   [
+    "🔐",
+    "Ingen mellanhand",
+    "Kommunen hittas i telefonen; din text och ditt namn når aldrig oss."
+   ]
+  ],
+  "faq": [
+   [
+    "Hur lång tid tar svaret?",
+    "Rumäniens lag om skrivelser (OG 27/2002) ger oftast 30 dagar. Be om ett diarienummer. Anonyma skrivelser ignoreras."
+   ],
+   [
+    "Stämmer adresserna?",
+    "Kontaktlistan är från december 2020 och vissa kan ha ändrats. Kolla kommunens webbplats."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Skriv till kommunen",
+  "categories": [
+   "Grop eller skadad väg",
+   "Trasig gatlampa",
+   "Skräp eller avfall",
+   "Vatten eller avlopp",
+   "Grönyta eller farligt träd",
+   "Herrelösa djur",
+   "Annat problem"
+  ]
+ }
+}

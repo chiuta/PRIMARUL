@@ -1,0 +1,53 @@
+{
+ "tagline": "pišite občini",
+ "singular": "Občina",
+ "fields": {
+  "email": "E-pošta",
+  "phone": "Telefon",
+  "website": "Spletna stran",
+  "opening_hours": "Delovni čas"
+ },
+ "reports": {
+  "ok": "✅ Podatki pravilni",
+  "wrong": "✏️ Podatki napačni",
+  "missing": "❌ Ni tam"
+ },
+ "landing": {
+  "headline": "Ste opazili težavo? Povejte občini.",
+  "lead": "Označite točko na zemljevidu, opišite napako in aplikacija pripravi e-pošto pristojni občini (Romunija).",
+  "cards": [
+   [
+    "✉️",
+    "Pošljete sami",
+    "Gre iz vašega poštnega programa in odgovor pride k vam."
+   ],
+   [
+    "🔐",
+    "Brez posrednika",
+    "Občina se določi v vašem telefonu; besedilo in ime nikoli ne pridejo do nas."
+   ]
+  ],
+  "faq": [
+   [
+    "Kako dolgo traja odgovor?",
+    "Romunski zakon o peticijah (OG 27/2002) praviloma daje 30 dni. Prosite za evidenčno številko. Anonimne vloge se prezrejo."
+   ],
+   [
+    "So naslovi pravilni?",
+    "Seznam stikov je iz decembra 2020 in nekateri so se morda spremenili. Preverite spletno stran občine."
+   ]
+  ]
+ },
+ "mail": {
+  "title": "Pišite občini",
+  "categories": [
+   "Udarna jama ali poškodovana cesta",
+   "Pokvarjena ulična svetilka",
+   "Smeti ali odpadki",
+   "Voda ali kanalizacija",
+   "Zelenica ali nevarno drevo",
+   "Potepuške živali",
+   "Druga težava"
+  ]
+ }
+}
